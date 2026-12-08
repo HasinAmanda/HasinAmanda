@@ -48,13 +48,16 @@ As a lifelong learner who builds and explores new concepts every single day, I a
 
 | Project | Description | Live Link |
 |:---|:---|:---|
-| **RoomDesk** | A comprehensive hotel management SaaS designed for streamlined booking management and seamless operations. | [roomdesk.app](https://roomdesk.app) |
-| **Study Focus Helper** | A productivity web application designed to help students maintain focus and manage their academic workflow. | [studyfocushub.app](https://studyfocushub.app) |
-| **WebToolHub** | A monetized platform hosting a variety of specialized utility tools and animated templates for everyday use. | [webtoolhub.app](https://webtoolhub.app) |
-| **Ecolux Villas** | Custom web platform and listing management interface built for modern hospitality businesses. | [ecoluxvillas.com](https://ecoluxvillas.com) |
-| **Xchange** | Created website for clothing Brand in Sri Lanka: Xchange according to thire requirement and optimised for mobile resposiveness| [xchangeofficial.com](https://www.xchangeofficial.com/) |
-| **Ceylon Premiums** | Website for Ceylon premiums to sell their products to foreign audience with High SEO optimized | [ceylonpremiums.com](https://www.ceylonpremiums.com/) |
-| **Business Solutions** | Custom point-of-sale (POS) systems and order management software developed directly for local businesses. | *Private Repos* |
+| RoomDesk | A comprehensive hotel management SaaS designed for streamlined booking management and seamless operations. | roomdesk.app |
+| Study Focus Helper | A productivity web application designed to help students maintain focus and manage their academic workflow. | studyfocushub.app |
+| WebToolHub | A monetized platform hosting a variety of specialized utility tools and animated templates for everyday use. | webtoolhub.app |
+| Ecolux Villas | Custom web platform and listing management interface built for modern hospitality businesses. | ecoluxvillas.com |
+| Xchange | Created website for clothing Brand in Sri Lanka: Xchange according to thire requirement and optimised for mobile resposiveness | xchangeofficial.com |
+| Ceylon Premiums | Website for Ceylon premiums to sell their products to foreign audience with High SEO optimized | ceylonpremiums.com |
+| LankaFlow | Construction project management platform originally built for Jayathissa Construction with budget and inventory tracking, later scaled into a SaaS product. | lankaflow-kappa.vercel.app |
+| GamePro | Web platform featuring mobile-optimized games playable directly in the browser. | gamepro.webtoolhub.app |
+| Lanka Pickups | Booking and showcase website built for a local Southern Province vehicle owner targeting tourist hires. | lankapickups.com |
+| Business Solutions | Custom point-of-sale (POS) systems and order management software developed directly for local businesses. | Private Repos |
 
 ---
 
