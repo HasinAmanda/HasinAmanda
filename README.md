@@ -48,7 +48,7 @@ As a lifelong learner who builds and explores new concepts every single day, I a
 
 | Project | Description | Live Link |
 | :--- | :--- | :--- |
-| **RoomDesk** | A comprehensive hotel management SaaS designed for streamlined booking management and seamless operations. | [roomdesk.app](https://roomdesk.app) |
+| **RoomDesk** | A comprehensive hotel management SaaS designed for streamlined booking management and seamless operations. | [roomdesk.app](https://roomdesk.vercel.app/) |
 | **Study Focus Helper** | A productivity web application designed to help students maintain focus and manage their academic workflow. | [studyfocushub.app](https://studyfocushub.app) |
 | **WebToolHub** | A monetized platform hosting a variety of specialized utility tools and animated templates for everyday use. | [webtoolhub.app](https://webtoolhub.app) |
 | **Ecolux Villas** | Custom web platform and listing management interface built for modern hospitality businesses. | [ecoluxvillas.com](https://ecoluxvillas.com) |
